@@ -11,6 +11,21 @@ After cloning the code and going into the Backend directory, follow below steps 
 ## List of Dependencies
 - langchain
 - django
+- pysqlite3
+- pypdf
+- openai
+- chromadb
+- pysqlite3-binary
+- tiktoken
+- google-search-results
+
+## Getting API Keys
+Make sure you do not leak these keys
+### OpenAI
+https://platform.openai.com/account/api-keys
+
+### SerpAPI
+https://serpapi.com/users/sign_in
 
 # Helpful commands
 ## pip
