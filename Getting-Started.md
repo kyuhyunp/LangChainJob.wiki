@@ -13,7 +13,7 @@ After cloning the code and going into the Backend directory, follow below steps 
 - django
 
 # Helpful commands
-## Pip
+## pip
 - Install using pip (`pip install`)
 - Upgrade pip (`pip install --upgrade pip`)
 - See version of installed item (`pip show {installed}`)
