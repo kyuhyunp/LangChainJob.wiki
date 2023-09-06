@@ -18,6 +18,7 @@ After cloning the code and going into the Backend directory, follow below steps 
 - pysqlite3-binary
 - tiktoken
 - google-search-results
+- streamlit
 
 ## Getting API Keys
 Make sure you do not leak these keys
