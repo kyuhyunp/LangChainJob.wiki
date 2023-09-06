@@ -8,6 +8,8 @@ After cloning the code and going into the Backend directory, follow below steps 
 4) Run Django Server (`python3 manage.py runserver`)
 5) Deactivate virtual environment with (`deactivate`)
 
+To run your application, (`streamlit run main.py`)
+
 ## List of Dependencies
 - langchain
 - django
