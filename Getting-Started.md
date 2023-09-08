@@ -14,6 +14,14 @@ To run your application, (`streamlit run main.py`)
 ```
 npx create-react-app my-app
 cd my-app
+cd src
+rm -f *
+cd ..
+```
+
+
+
+```
 npm start
 ```
 
