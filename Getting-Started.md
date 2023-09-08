@@ -5,10 +5,18 @@ After cloning the code and going into the Backend directory, follow below steps 
 1) Initialize virtual environement with (`python3 -m venv env`)
 2) Activate virtual environment with (`source env/bin/activate`)
 3) Install dependencies with (`pip install {dependency_name}`)
-4) Run Django Server (`python3 manage.py runserver`)
-5) Deactivate virtual environment with (`deactivate`)
+4) Deactivate virtual environment with (`deactivate`)
 
+## Backend
 To run your application, (`streamlit run main.py`)
+
+## FrontEnd
+```
+npx create-react-app my-app
+cd my-app
+npm start
+```
+
 
 ## List of Dependencies
 - langchain
