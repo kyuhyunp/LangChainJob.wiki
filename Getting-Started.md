@@ -37,6 +37,10 @@ npm start
 - tiktoken
 - google-search-results
 - streamlit
+- google-api-python-client
+- google-auth-httplib2
+- google-auth-oauthlib
+- beautifulsoup4
 
 ## Getting API Keys
 Make sure you do not leak these keys
