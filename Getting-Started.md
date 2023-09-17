@@ -9,6 +9,7 @@ After cloning the code and going into the Backend directory, follow below steps 
 
 ## Backend
 To run your application, (`streamlit run main.py`)
+
 To run a script, (`python3 script.py`)
 
 ## FrontEnd
