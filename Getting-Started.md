@@ -43,6 +43,7 @@ npm start
 - google-auth-httplib2
 - google-auth-oauthlib
 - beautifulsoup4
+- lxml
 
 ## Getting API Keys
 Make sure you do not leak these keys
