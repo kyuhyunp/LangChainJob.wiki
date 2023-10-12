@@ -12,6 +12,21 @@ To run your application, (`streamlit run main.py`)
 
 To run a script, (`python3 script.py`)
 
+### Setting up Django
+Assuming that `django` is installed with pip in the virtual environment,
+
+1) `mkdir src`
+2) `cd src`
+3) `django-admin startproject [project_name] .`
+4) `python manage.py runserver`
+5) Go to the URL in the terminal
+
+
+
+
+
+
+
 ## FrontEnd
 ```
 npx create-react-app my-app
