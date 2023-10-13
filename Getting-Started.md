@@ -59,6 +59,7 @@ npm start
 - google-auth-oauthlib
 - beautifulsoup4
 - lxml
+- djangorestframework
 
 ## Getting API Keys
 Make sure you do not leak these keys
