@@ -12,15 +12,10 @@ To run your application, (`streamlit run main.py`)
 
 To run a script, (`python3 script.py`)
 
-### Setting up Django
-Assuming that `django` is installed with pip in the virtual environment,
-
-1) `mkdir src`
-2) `cd src`
-3) `django-admin startproject [project_name] .`
-4) `python manage.py runserver`
-5) Go to the URL in the terminal
-
+### Setting up Flask
+1) `export FLASK_APP=server.py`
+2) `flask run`
+3) Navigate to localhost:5000
 
 
 
@@ -45,7 +40,6 @@ npm start
 
 ## List of Dependencies
 - langchain
-- django
 - pysqlite3
 - pypdf
 - openai
@@ -59,7 +53,7 @@ npm start
 - google-auth-oauthlib
 - beautifulsoup4
 - lxml
-- djangorestframework
+- flask
 
 ## Getting API Keys
 Make sure you do not leak these keys
