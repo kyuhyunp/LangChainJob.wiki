@@ -5,5 +5,5 @@ This is a generative AI driven job search log that can retrieve weekly emails fr
 ## TABLE OF CONTENTS:
 0. [Getting Started](https://github.com/kyuhyunp/LangChainJob/wiki/Getting-Started)
 1. [Logical Workflow](https://github.com/kyuhyunp/LangChainJob/wiki/Logical-Workflow)
-2. [Front End | UI UX]
+2. [Front End | UI UX](https://github.com/kyuhyunp/LangChainJob/wiki/Front-End-%7C-UI-UX)
 3. [Back End | APIs]
