@@ -47,7 +47,6 @@ npm start
 - pysqlite3-binary
 - tiktoken
 - google-search-results
-- streamlit
 - google-api-python-client
 - google-auth-httplib2
 - google-auth-oauthlib
