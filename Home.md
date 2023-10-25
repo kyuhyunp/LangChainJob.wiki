@@ -1,4 +1,9 @@
 Welcome to the LangChainJob wiki!
 
+This is a generative AI driven job search log that can retrieve weekly emails from Gmail in the past 52 weeks and automatically fill out the job search log.
+
 ## TABLE OF CONTENTS:
 0. [Getting Started](https://github.com/kyuhyunp/LangChainJob/wiki/Getting-Started)
+1. [Logical Workflow]
+2. [Front End | UI UX]
+3. [Back End | APIs]
