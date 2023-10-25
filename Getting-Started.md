@@ -15,9 +15,10 @@ After cloning the code and going into the Backend directory, follow below steps 
 
 
 ### Gmail API
+https://developers.google.com/gmail/api/reference/rest
 
-
-
+#### Python Quick Start
+Follow the instructions from [here](https://developers.google.com/gmail/api/quickstart/python)
 
 ## FrontEnd
 ```
