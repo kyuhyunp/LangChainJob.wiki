@@ -8,10 +8,6 @@ After cloning the code and going into the Backend directory, follow below steps 
 4) Deactivate virtual environment with (`deactivate`)
 
 ## Backend
-To run your application, (`streamlit run main.py`)
-
-To run a script, (`python3 script.py`)
-
 ### Setting up Flask
 1) `export FLASK_APP=server.py`
 2) `flask run`
