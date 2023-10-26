@@ -34,18 +34,22 @@ Also, to get the answer in a direct non-sentence format, I had to write
 
 ## Server Side Event
 ![image](https://github.com/kyuhyunp/LangChainJob/assets/70357536/fa7b1bbe-77ac-4b12-b446-144388d292af)
+
 Only server can send messages to client. In our use case, we do not need bidirectional communication from server to client. There is a limitation on the maximum number of connections at once, so to support a lot of users, it might require a queue of requests or an alternative approach.
 
 ### Alternatives
 There are a few alternatives to the server side event approach.
 #### Short Polling
 ![image](https://github.com/kyuhyunp/LangChainJob/assets/70357536/0f9f32f0-e0c5-496e-9664-a04df33bd49b)
+
 The client pings the server at some specific interval. However, the request back and forth is often wasteful.
 
 #### Long Polling
 ![image](https://github.com/kyuhyunp/LangChainJob/assets/70357536/2b0c08d9-d1d4-4728-a70f-cd5d3b22db57)
+
 The connection between the client and the server is persisted. However, the connection is not open for multiple messages from the server side. This can be problematic if the server needs to break up messages in multiple parts and send them in different batch.
 
 #### Web Socket
 ![image](https://github.com/kyuhyunp/LangChainJob/assets/70357536/10d698d5-ca9f-44c1-b319-72d7afa84db0)
+
 The web socket allows bidirectional communication between the client and the server. The requests are fast and light-weight. 
