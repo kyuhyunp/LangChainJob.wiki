@@ -2,7 +2,7 @@
 # Set Up
 After cloning the code and going into the Backend directory, follow below steps to use virtual environment. 
 
-1) Initialize virtual environement with (`python3 -m venv env`)https://github.com/kyuhyunp/LangChainJob/wiki/_new
+1) Initialize virtual environement with (`python3 -m venv env`)
 2) Activate virtual environment with (`source env/bin/activate`)
 3) Install dependencies with (`pip install {dependency_name}`)
 4) Deactivate virtual environment with (`deactivate`)
